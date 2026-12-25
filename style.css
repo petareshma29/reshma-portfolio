@@ -1153,3 +1153,163 @@ a {
     transition-duration: .01ms !important;
   }
 }
+
+/* =================================
+   RIGHT SIDE PROFILE SNAPSHOT CARD
+================================= */
+
+.hero {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 45px;
+}
+
+.hero-copy {
+  width: 56%;
+  max-width: 680px;
+  flex: 1 1 56%;
+}
+
+.hero-profile-card {
+  position: relative;
+  z-index: 5;
+  flex: 0 1 390px;
+  width: 390px;
+  max-width: 40%;
+  padding: 32px;
+  border: 1px solid rgba(255,255,255,.8);
+  border-radius: 26px;
+  background: rgba(255,255,255,.58);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 20px 55px rgba(65,42,91,.13);
+  animation: fadeIn 1.2s ease both;
+}
+
+.profile-card-label {
+  color: #9165b5;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin: 0 0 17px;
+}
+
+.hero-profile-card h3 {
+  color: #302450;
+  font: 600 2rem/1.25 "Playfair Display", serif;
+  margin: 0 0 25px;
+}
+
+.profile-card-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 0;
+  border-bottom: 1px solid rgba(112,82,145,.15);
+}
+
+.profile-card-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  border-radius: 13px;
+  background: #eee4f8;
+  color: #8058ac;
+  font-size: .8rem;
+  font-weight: 700;
+}
+
+.profile-card-item strong {
+  display: block;
+  color: #392b56;
+  font-size: .88rem;
+}
+
+.profile-card-item small {
+  display: block;
+  color: #82728f;
+  font-size: .74rem;
+  margin-top: 5px;
+}
+
+.profile-card-score {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 23px;
+  padding: 16px 18px;
+  border-radius: 16px;
+  background: linear-gradient(110deg, #eee2fa, #fce9f1);
+}
+
+.profile-card-score strong {
+  color: #76509e;
+  font: 700 2.2rem "Playfair Display", serif;
+}
+
+.profile-card-score span {
+  color: #665477;
+  font-size: .82rem;
+  font-weight: 700;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+  .hero {
+    gap: 22px;
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .hero-copy {
+    width: 53%;
+    flex-basis: 53%;
+  }
+
+  .hero-profile-card {
+    flex-basis: 350px;
+    max-width: 44%;
+    padding: 23px;
+  }
+
+  .hero-profile-card h3 {
+    font-size: 1.7rem;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 680px) {
+  .hero {
+    height: auto;
+    min-height: 0;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+    gap: 35px;
+    padding: 120px 7% 95px;
+  }
+
+  .hero-copy {
+    width: 100%;
+    max-width: 100%;
+    flex: none;
+  }
+
+  .hero-profile-card {
+    width: 100%;
+    max-width: 100%;
+    flex: none;
+    padding: 25px;
+  }
+
+  .hero-profile-card h3 {
+    font-size: 1.8rem;
+  }
+
+  .profile-card-item strong {
+    font-size: .84rem;
+  }
+}
