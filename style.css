@@ -1313,3 +1313,393 @@ a {
     font-size: .84rem;
   }
 }
+
+/* =====================================
+   NEW LIGHT LAVENDER HOME PAGE
+   Only HERO section styling
+===================================== */
+
+.site-header {
+  top: 24px;
+  left: 4.8%;
+  right: 4.8%;
+  align-items: center;
+}
+
+.brand {
+  font: 700 2.2rem "Playfair Display", serif;
+  color: #352052;
+  text-decoration: none;
+}
+
+.brand span {
+  display: none;
+}
+
+.nav-links {
+  background: rgba(255,255,255,.78);
+  border: 1px solid #eee5fa;
+  box-shadow: 0 5px 22px rgba(95,65,130,.06);
+  color: #352052;
+}
+
+.nav-links a.active {
+  color: #9855c7;
+}
+
+.resume-btn {
+  background: #8744b5;
+  color: #fff;
+  border-radius: 30px;
+}
+
+/* HERO BACKGROUND */
+
+.hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.08fr .92fr;
+  align-items: center;
+  gap: 35px;
+  width: 100%;
+  min-height: 790px;
+  height: min(100vh, 940px);
+  padding: 125px 7% 75px;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 90% 50%, #f0e3ff 0%, transparent 38%),
+    radial-gradient(ellipse at 5% 10%, #f0eaff 0%, transparent 30%),
+    linear-gradient(115deg, #ffffff 0%, #fbf8ff 55%, #f5edff 100%);
+}
+
+.hero:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 75% 20%, #ffffff 0, transparent 20%),
+    radial-gradient(circle at 12% 85%, #f5eaff 0, transparent 25%);
+  pointer-events: none;
+}
+
+.hero-glow,
+.glow-one,
+.glow-two {
+  display: none;
+}
+
+/* LEFT CONTENT */
+
+.hero-copy {
+  position: relative;
+  z-index: 5;
+  width: 100%;
+  max-width: 690px;
+  margin: 0;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 15px;
+  margin: 0 0 24px;
+  border: 1px solid #e5d1f7;
+  border-radius: 30px;
+  background: #f9f2ff;
+  color: #493365;
+  font: 700 .78rem "DM Sans", sans-serif;
+  letter-spacing: 1px;
+}
+
+.eyebrow-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #a45bd0;
+}
+
+.eyebrow-separator {
+  color: #a45bd0;
+}
+
+.hero h1 {
+  font: 700 clamp(4rem, 6.5vw, 6.5rem)/.98
+        "Playfair Display", serif;
+  letter-spacing: -3px;
+  color: #291747;
+  margin: 0 0 22px;
+}
+
+.hero h1 span {
+  color: #9251c5;
+  font-style: italic;
+}
+
+.sparkle {
+  display: none;
+}
+
+.hero h2 {
+  max-width: 650px;
+  color: #33244f;
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
+  line-height: 1.6;
+  font-weight: 700;
+  margin: 0;
+}
+
+.hero h2 b {
+  color: #a36acb;
+}
+
+.motto {
+  font: 600 1.45rem "DM Sans", sans-serif;
+  color: #9152bd;
+  margin: 17px 0;
+}
+
+.motto span {
+  color: #c49bdc;
+  padding: 0 5px;
+}
+
+.hero-description {
+  max-width: 560px;
+  color: #625873;
+  font-size: 1rem;
+  line-height: 1.8;
+  margin: 12px 0;
+}
+
+/* BUTTONS */
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 25px 0 24px;
+}
+
+.button {
+  padding: 14px 24px;
+  font-size: .9rem;
+  border-radius: 35px;
+}
+
+.button-primary {
+  background: #8544b4;
+  color: white;
+  box-shadow: 0 7px 18px #8544b426;
+}
+
+.button-ghost {
+  background: #ffffffb8;
+  border: 1.5px solid #a16bc8;
+  color: #573775;
+}
+
+/* TECHNOLOGY TAGS */
+
+.tech-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.tech-chips span {
+  padding: 9px 15px;
+  background: #faf4ff;
+  border: 1px solid #e9d8f7;
+  border-radius: 30px;
+  color: #55366f;
+  font-size: .8rem;
+  font-weight: 700;
+}
+
+/* RIGHT PROFILE PHOTO */
+
+.hero-portrait {
+  position: relative;
+  z-index: 4;
+  width: 100%;
+  max-width: 460px;
+  justify-self: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px;
+}
+
+.portrait-decoration {
+  position: absolute;
+  width: 95%;
+  aspect-ratio: 1;
+  top: 1%;
+  left: 2%;
+  border-radius: 50%;
+  background: #ead9fa;
+  opacity: .6;
+  transform: translate(10px, 8px);
+}
+
+.portrait-frame {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  padding: 9px;
+  border: 2px solid #c69ce8;
+  background: #fff;
+  box-shadow: 0 15px 45px #8d5ab526;
+  overflow: hidden;
+}
+
+.portrait-frame img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center 25%;
+  border-radius: 50%;
+}
+
+.portrait-sparkle {
+  position: absolute;
+  z-index: 3;
+  color: #a45acb;
+  font-size: 2rem;
+}
+
+.sparkle-one {
+  top: 5%;
+  right: 4%;
+}
+
+.sparkle-two {
+  bottom: 26%;
+  left: -1%;
+  font-size: 1.5rem;
+}
+
+.portrait-caption {
+  position: relative;
+  z-index: 3;
+  color: #8b56b3;
+  font: italic 1.25rem "Dancing Script", cursive;
+  margin: 20px 0 0;
+  transform: rotate(-4deg);
+}
+
+/* REMOVE OLD HERO DECORATIONS */
+
+.swing-stage,
+.swing-wrap,
+.swing-girl,
+.swing-shadow,
+.side-note,
+.butterfly,
+.moon,
+.scroll-cue,
+.hero-bottom-wave {
+  display: none !important;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+  .hero {
+    grid-template-columns: 1fr .8fr;
+    gap: 20px;
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .hero h1 {
+    font-size: 4.3rem;
+  }
+
+  .hero-portrait {
+    max-width: 340px;
+  }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 680px) {
+
+  .site-header {
+    top: 12px;
+    left: 5%;
+    right: 5%;
+  }
+
+  .brand {
+    font-size: 1.8rem;
+  }
+
+  .hero {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    height: auto;
+    min-height: 0;
+    padding: 115px 7% 55px;
+    gap: 35px;
+  }
+
+  .hero-copy {
+    width: 100%;
+  }
+
+  .eyebrow {
+    font-size: .65rem;
+    letter-spacing: .5px;
+    padding: 8px 11px;
+    margin-bottom: 20px;
+  }
+
+  .hero h1 {
+    font-size: clamp(3.4rem, 13vw, 4.5rem);
+    letter-spacing: -2px;
+  }
+
+  .hero h2 {
+    font-size: .98rem;
+  }
+
+  .motto {
+    font-size: 1.1rem;
+  }
+
+  .hero-description {
+    font-size: .93rem;
+  }
+
+  .hero-actions {
+    gap: 10px;
+  }
+
+  .button {
+    padding: 12px 16px;
+    font-size: .8rem;
+  }
+
+  .tech-chips span {
+    font-size: .72rem;
+  }
+
+  .hero-portrait {
+    width: 82%;
+    max-width: 310px;
+    margin: 0 auto;
+  }
+
+  .portrait-caption {
+    font-size: 1.1rem;
+  }
+
+}
